@@ -1,0 +1,358 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+    
+- intent: ask_change
+  examples: |
+    - give me change quote
+    - change quote
+    - show change quote
+
+- intent: ask_abilities
+  examples: |
+    - give me abilities quote
+    - abilities quote
+    - show abilities quote
+
+- intent: ask_inspirational
+  examples: |
+    - give me inspirational quote
+    - inspirational quote
+    - show inspirational quote
+
+- intent: ask_aliteracy
+  examples: |
+    - give me aliteracy quote
+    - aliteracy quote
+    - show aliteracy quote
+
+- intent: ask_be-yourself
+  examples: |
+    - give me be-yourself quote
+    - be-yourself quote
+    - show be-yourself quote
+
+- intent: ask_adulthood
+  examples: |
+    - give me adulthood quote
+    - adulthood quote
+    - show adulthood quote
+
+- intent: ask_life
+  examples: |
+    - give me life quote
+    - life quote
+    - show life quote
+
+- intent: ask_edison
+  examples: |
+    - give me edison quote
+    - edison quote
+    - show edison quote
+
+- intent: ask_misattributed-eleanor-roosevelt
+  examples: |
+    - give me misattributed-eleanor-roosevelt quote
+    - misattributed-eleanor-roosevelt quote
+    - show misattributed-eleanor-roosevelt quote
+
+- intent: ask_humor
+  examples: |
+    - give me humor quote
+    - humor quote
+    - show humor quote
+
+- intent: ask_friends
+  examples: |
+    - give me friends quote
+    - friends quote
+    - show friends quote
+
+- intent: ask_courage
+  examples: |
+    - give me courage quote
+    - courage quote
+    - show courage quote
+
+- intent: ask_simplicity
+  examples: |
+    - give me simplicity quote
+    - simplicity quote
+    - show simplicity quote
+
+- intent: ask_love
+  examples: |
+    - give me love quote
+    - love quote
+    - show love quote
+
+- intent: ask_fantasy
+  examples: |
+    - give me fantasy quote
+    - fantasy quote
+    - show fantasy quote
+
+- intent: ask_activism
+  examples: |
+    - give me activism quote
+    - activism quote
+    - show activism quote
+
+- intent: ask_friendship
+  examples: |
+    - give me friendship quote
+    - friendship quote
+    - show friendship quote
+
+- intent: ask_books
+  examples: |
+    - give me books quote
+    - books quote
+    - show books quote
+
+- intent: ask_fate
+  examples: |
+    - give me fate quote
+    - fate quote
+    - show fate quote
+
+- intent: ask_happiness
+  examples: |
+    - give me happiness quote
+    - happiness quote
+    - show happiness quote
+
+- intent: ask_attributed-no-source
+  examples: |
+    - give me attributed-no-source quote
+    - attributed-no-source quote
+    - show attributed-no-source quote
+
+- intent: ask_comedy
+  examples: |
+    - give me comedy quote
+    - comedy quote
+    - show comedy quote
+
+- intent: ask_children
+  examples: |
+    - give me children quote
+    - children quote
+    - show children quote
+
+- intent: ask_general
+  examples: |
+    - give me general quote
+    - general quote
+    - show general quote
+
+- intent: ask_imagination
+  examples: |
+    - give me imagination quote
+    - imagination quote
+    - show imagination quote
+
+- intent: ask_music
+  examples: |
+    - give me music quote
+    - music quote
+    - show music quote
+
+- intent: ask_learning
+  examples: |
+    - give me learning quote
+    - learning quote
+    - show learning quote
+
+- intent: ask_dumbledore
+  examples: |
+    - give me dumbledore quote
+    - dumbledore quote
+    - show dumbledore quote
+
+- intent: ask_misattributed-to-mother-teresa
+  examples: |
+    - give me misattributed-to-mother-teresa quote
+    - misattributed-to-mother-teresa quote
+    - show misattributed-to-mother-teresa quote
+
+- intent: ask_death
+  examples: |
+    - give me death quote
+    - death quote
+    - show death quote
+
+- intent: ask_chocolate
+  examples: |
+    - give me chocolate quote
+    - chocolate quote
+    - show chocolate quote
+
+- intent: ask_misattributed-to-c-s-lewis
+  examples: |
+    - give me misattributed-to-c-s-lewis quote
+    - misattributed-to-c-s-lewis quote
+    - show misattributed-to-c-s-lewis quote
+
+- intent: ask_knowledge
+  examples: |
+    - give me knowledge quote
+    - knowledge quote
+    - show knowledge quote
+
+- intent: ask_read
+  examples: |
+    - give me read quote
+    - read quote
+    - show read quote
+
+- intent: ask_girls
+  examples: |
+    - give me girls quote
+    - girls quote
+    - show girls quote
+
+- intent: ask_hope
+  examples: |
+    - give me hope quote
+    - hope quote
+    - show hope quote
+
+- intent: ask_attributed
+  examples: |
+    - give me attributed quote
+    - attributed quote
+    - show attributed quote
+
+- intent: ask_misattributed-to-einstein
+  examples: |
+    - give me misattributed-to-einstein quote
+    - misattributed-to-einstein quote
+    - show misattributed-to-einstein quote
+
+- intent: ask_drug
+  examples: |
+    - give me drug quote
+    - drug quote
+    - show drug quote
+
+- intent: ask_alcohol
+  examples: |
+    - give me alcohol quote
+    - alcohol quote
+    - show alcohol quote
+
+- intent: ask_the-hunger-games
+  examples: |
+    - give me the-hunger-games quote
+    - the-hunger-games quote
+    - show the-hunger-games quote
+
+- intent: ask_bilbo
+  examples: |
+    - give me bilbo quote
+    - bilbo quote
+    - show bilbo quote
+
+- intent: ask_live-death-love
+  examples: |
+    - give me live-death-love quote
+    - live-death-love quote
+    - show live-death-love quote
+
+- intent: ask_good
+  examples: |
+    - give me good quote
+    - good quote
+    - show good quote
+
+- intent: ask_education
+  examples: |
+    - give me education quote
+    - education quote
+    - show education quote
+
+- intent: ask_troubles
+  examples: |
+    - give me troubles quote
+    - troubles quote
+    - show troubles quote
+
+- intent: ask_authors
+  examples: |
+    - give me authors quote
+    - authors quote
+    - show authors quote
+
+- intent: ask_beatles
+  examples: |
+    - give me beatles quote
+    - beatles quote
+    - show beatles quote
+
+- intent: ask_mistakes
+  examples: |
+    - give me mistakes quote
+    - mistakes quote
+    - show mistakes quote
+
+- intent: ask_integrity
+  examples: |
+    - give me integrity quote
+    - integrity quote
+    - show integrity quote
+
+- intent: ask_elizabeth-bennet
+  examples: |
+    - give me elizabeth-bennet quote
+    - elizabeth-bennet quote
+    - show elizabeth-bennet quote
+
+- intent: ask_age
+  examples: |
+    - give me age quote
+    - age quote
+    - show age quote
+
+- intent: ask_god
+  examples: |
+    - give me god quote
+    - god quote
+    - show god quote
+
+- intent: ask_misattributed-mark-twain
+  examples: |
+    - give me misattributed-mark-twain quote
+    - misattributed-mark-twain quote
+    - show misattributed-mark-twain quote
+
+- intent: ask_christianity
+  examples: |
+    - give me christianity quote
+    - christianity quote
+    - show christianity quote
+
+- intent: ask_truth
+  examples: |
+    - give me truth quote
+    - truth quote
+    - show truth quote
+
+- intent: ask_adventure
+  examples: |
+    - give me adventure quote
+    - adventure quote
+    - show adventure quote
+
+- intent: ask_better-life-empathy
+  examples: |
+    - give me better-life-empathy quote
+    - better-life-empathy quote
+    - show better-life-empathy quote

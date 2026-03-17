@@ -1,0 +1,104 @@
+version: "3.1"
+
+stories:
+
+- story: greet user
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+
+- story: give quote
+  steps:
+  - intent: ask_change
+  - action: action_get_quote
+
+- story: give quote abilities
+  steps:
+  - intent: ask_abilities
+  - action: action_get_quote
+
+- story: give inspirational quote
+  steps:
+  - intent: ask_inspirational
+  - action: action_get_quote
+
+- story: give aliteracy quote
+  steps:
+  - intent: ask_aliteracy
+  - action: action_get_quote
+
+- story: give be yourself quote
+  steps:
+  - intent: ask_be-yourself
+  - action: action_get_quote
+
+- story: give adulthood quote
+  steps:
+  - intent: ask_adulthood
+  - action: action_get_quote
+
+- story: give life quote
+  steps:
+  - intent: ask_life
+  - action: action_get_quote
+
+- story: give edison quote
+  steps:
+  - intent: ask_edison
+  - action: action_get_quote
+
+- story: give humor quote
+  steps:
+  - intent: ask_humor
+  - action: action_get_quote
+
+- story: give friends quote
+  steps:
+  - intent: ask_friends
+  - action: action_get_quote
+
+- story: give courage quote
+  steps:
+  - intent: ask_courage
+  - action: action_get_quote
+
+- story: give simplicity quote
+  steps:
+  - intent: ask_simplicity
+  - action: action_get_quote
+
+- story: give love quote
+  steps:
+  - intent: ask_love
+  - action: action_get_quote
+
+- story: give fantasy quote
+  steps:
+  - intent: ask_fantasy
+  - action: action_get_quote
+
+- story: give activism quote
+  steps:
+  - intent: ask_activism
+  - action: action_get_quote
+
+- story: give friendship quote
+  steps:
+  - intent: ask_friendship
+  - action: action_get_quote
+
+- story: give books quote
+  steps:
+  - intent: ask_books
+  - action: action_get_quote
+
+- story: give fate quote
+  steps:
+  - intent: ask_fate
+  - action: action_get_quote
+
+- story: give happiness quote
+  steps:
+  - intent: ask_happiness
+  - action: action_get_quote

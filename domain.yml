@@ -1,0 +1,38 @@
+version: "3.1"
+
+intents:
+  - greet
+  - ask_change
+  - ask_abilities
+  - ask_inspirational
+  - ask_aliteracy
+  - ask_be-yourself
+  - ask_adulthood
+  - ask_life
+  - ask_edison
+  - ask_humor
+  - ask_friends
+  - ask_courage
+  - ask_simplicity
+  - ask_love
+  - ask_fantasy
+  - ask_activism
+  - ask_friendship
+  - ask_books
+  - ask_fate
+  - ask_happiness
+
+responses:
+
+  utter_greet:
+  - text: "Hello! I am a Quotes Recommendation Chatbot. Ask me for a quote."
+
+  utter_goodbye:
+  - text: "Goodbye! Have a nice day."
+
+actions:
+  - action_get_quote
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
